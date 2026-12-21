@@ -2,7 +2,7 @@
 
 I am completing an MSc in Data Science, AI & Digital Business at GISMA University of Applied Sciences, Germany (thesis submitted, results awaited), and I hold a B.E. in Computer Science (AI & ML). Before that, I worked in automotive manufacturing and operations, so I like problems where data meets the shop floor: predictive maintenance, operations and customer behaviour. I am looking for roles in data science, data analytics and machine learning.
 
-Nagpur, India, open to relocation and remote, anandborkar.aero20@gmail.com, [LinkedIn](https://www.linkedin.com/in/anand-borkar-19567472)
+Nagpur, India, open to relocation and remote, anandborkar.aero20@gmail.com, [LinkedIn](https://www.linkedin.com/in/anand-surendra-borkar-19567472)
 
 ## Projects
 
